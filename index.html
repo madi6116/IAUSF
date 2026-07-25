@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IAU San Francisco (IAUSF) – International American University</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <script>
+  // Prevent Google Translate from breaking number elements
+  document.addEventListener('DOMContentLoaded', function() {
+    const observer = new MutationObserver(function() {
+      document.querySelectorAll(
+        '.stat-num, .td-total, .total-cell, .why-sj-stat, .safety-num, .tuition-table td, .ip-table td'
+      ).forEach(el => {
+        el.setAttribute('translate', 'no')
+        el.classList.add('notranslate')
+      })
+    })
+    observer.observe(document.body, { childList: true, subtree: true })
+  })
+</script>
+  </head>
+  <div id="google_translate_element" style="display:none"></div>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      includedLanguages: 'es,zh-CN,vi,ar,fr,pt,ms,mn,ru,ko,ja',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

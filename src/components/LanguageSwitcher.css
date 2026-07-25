@@ -1,0 +1,32 @@
+.lang-switcher { position: relative; }
+
+.lang-trigger {
+  display: flex; align-items: center; gap: 5px;
+  padding: 6px 10px; border-radius: 8px;
+  background: none; border: 1.5px solid rgba(26,100,183,.15);
+  cursor: pointer; font-family: var(--font);
+  color: var(--blue-dark); font-size: 12px; font-weight: 700;
+  transition: background .2s, border-color .2s; white-space: nowrap;
+}
+.lang-trigger:hover { background: var(--bg-light); border-color: var(--blue); }
+
+.lang-flag { font-size: 14px; line-height: 1; }
+.lang-code { font-size: 11px; font-weight: 800; letter-spacing: .04em; }
+
+.lang-dropdown {
+  position: absolute; top: calc(100% + 6px); right: 0;
+  background: #fff; border: 1.5px solid rgba(26,100,183,.12);
+  border-radius: 12px; padding: 6px 0; min-width: 160px;
+  box-shadow: 0 12px 40px rgba(17,32,68,.15); z-index: 9999;
+  animation: fadeIn .15s ease;
+}
+
+.lang-option {
+  width: 100%; text-align: left; background: none; border: none;
+  padding: 9px 16px; cursor: pointer; display: flex;
+  align-items: center; gap: 10px; font-family: var(--font);
+  font-size: 13px; color: var(--gray-dk); transition: background .15s;
+}
+.lang-option:hover   { background: var(--bg-light); color: var(--blue-dark); }
+.lang-option.active  { color: var(--blue); font-weight: 700; background: var(--blue-pale); }
+.lang-check { margin-left: auto; color: var(--blue); font-weight: 800; font-size: 12px; }

@@ -1,0 +1,58 @@
+.explore-intro {
+  max-width: 800px; margin: 0 auto 56px; text-align: center;
+  font-size: 16px; color: var(--gray-dk); line-height: 1.8;
+}
+
+.explore-section { margin-bottom: 60px; }
+.explore-section-header {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 24px; padding-bottom: 12px;
+  border-bottom: 2px solid var(--blue-pale);
+}
+.explore-section-header h2 {
+  font-size: 22px; font-weight: 800; color: var(--blue-dark);
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.explore-card {
+  background: #fff; border-radius: var(--r-lg);
+  border: 1.5px solid rgba(26,100,183,.1);
+  display: flex; flex-direction: column;
+  transition: var(--tr); text-decoration: none; overflow: hidden;
+}
+.explore-card:hover {
+  transform: translateY(-4px); box-shadow: var(--sh-lg);
+  border-color: var(--blue-light);
+}
+.explore-img-wrap { height: 150px; overflow: hidden; }
+.explore-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.explore-card:hover .explore-img-wrap img { transform: scale(1.05); }
+.explore-card-body { padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.explore-card h3 { font-size: 15px; font-weight: 700; color: var(--blue-dark); }
+.explore-card p  { font-size: 13px; color: var(--gray-mid); line-height: 1.65; flex: 1; }
+.explore-link    { font-size: 12px; font-weight: 700; color: var(--blue); margin-top: 4px; }
+
+.transit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+.transit-card {
+  background: var(--bg-light); border-radius: var(--r);
+  border: 1.5px solid rgba(26,100,183,.08);
+  padding: 16px 18px; display: flex; flex-direction: column; gap: 6px;
+  transition: var(--tr); text-decoration: none;
+}
+.transit-card:hover { border-color: var(--blue); background: var(--blue-pale); }
+.transit-card strong { font-size: 13px; font-weight: 700; color: var(--blue-dark); }
+.transit-card p { font-size: 12px; color: var(--gray-mid); line-height: 1.5; margin: 0; }
+
+@media(max-width: 600px) {
+  .explore-grid   { grid-template-columns: 1fr; }
+  .transit-grid   { grid-template-columns: 1fr; }
+}

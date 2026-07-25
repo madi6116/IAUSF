@@ -1,0 +1,75 @@
+/* Inner page layout */
+.ip-prog-layout { 
+  display: grid; 
+  grid-template-columns: 1fr 280px; 
+  gap: 40px; 
+  align-items: start;
+  min-width: 0;
+}
+
+.ip-prog-layout > div {
+  min-width: 0;
+  overflow: hidden;
+}
+.ip-prog-sidebar { display:flex; flex-direction:column; gap:20px; position:sticky; top:calc(var(--bars-h) + 24px); }
+.ip-sidebar-card { background:#fff; border-radius:var(--r-lg); border:1.5px solid rgba(26,100,183,.1); padding:24px; box-shadow:var(--sh); }
+.ip-sidebar-card h3 { font-size:15px; font-weight:800; color:var(--blue-dark); margin-bottom:10px; }
+.ip-sidebar-card p  { font-size:13px; color:var(--gray-dk); line-height:1.6; }
+.ip-sidebar-links { display:flex; flex-direction:column; gap:4px; }
+.ip-sidebar-link { font-size:13px; color:var(--blue); padding:6px 10px; border-radius:8px; transition:var(--tr); display:block; }
+.ip-sidebar-link:hover { background:var(--bg-light); }
+
+/* Meta bar */
+.ip-meta-bar { display:flex; align-items:center; gap:16px; flex-wrap:wrap; background:var(--bg-light); border-radius:12px; padding:12px 16px; margin-bottom:24px; }
+.ip-meta-item { display:flex; flex-direction:column; gap:2px; }
+.ip-meta-label { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--gray-mid); }
+.ip-meta-val   { font-size:13px; font-weight:600; color:var(--blue-dark); }
+.ip-meta-val a { color:var(--blue); }
+
+
+
+
+/* Prose */
+.ip-prose { font-size:14px; color:var(--gray-dk); line-height:1.8; }
+.ip-prose h2 { font-size:18px; font-weight:800; color:var(--blue-dark); margin:28px 0 12px; }
+.ip-prose h3 { font-size:15px; font-weight:700; color:var(--blue-dark); margin:20px 0 8px; }
+.ip-prose p  { margin-bottom:12px; }
+.ip-prose ol, .ip-prose ul { padding-left:22px; margin-bottom:16px; display:flex; flex-direction:column; gap:6px; }
+.ip-prose li { font-size:14px; line-height:1.7; }
+.ip-prose strong { color:var(--blue-dark); }
+.ip-prose a  { color:var(--blue); font-weight:600; }
+.ip-prose .highlight { background:var(--bg-light); border-left:4px solid var(--blue); border-radius:0 8px 8px 0; padding:14px 18px; }
+
+/* Tables */
+.ip-table-wrap { overflow-x:auto; border-radius:12px; border:1px solid rgba(26,100,183,.1); margin-bottom:16px; box-shadow:var(--sh); }
+.ip-table { width:100%; border-collapse:collapse; font-size:13px; white-space:nowrap; }
+.ip-table thead tr { background:var(--blue-dark); color:#fff; }
+.ip-table th { padding:11px 14px; text-align:left; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; }
+.ip-table tbody tr:nth-child(even) { background:var(--bg-light); }
+.ip-table tbody tr:hover { background:var(--blue-pale); }
+.ip-table td { padding:12px 14px; color:var(--gray-dk); border-bottom:1px solid rgba(26,100,183,.06); }
+.td-name  { font-weight:700; color:var(--blue-dark) !important; }
+.td-total { font-weight:800; color:var(--blue) !important; font-size:14px !important; }
+.ip-table-note { font-size:12px; color:var(--gray-mid); margin-top:4px; }
+.ip-cur-header td { background:rgba(26,100,183,.06) !important; font-weight:700; color:var(--blue-dark) !important; }
+.ip-cur-total td  { background:var(--blue-pale) !important; font-weight:800; }
+
+/* CTA row */
+.ip-cta-row { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+
+/* Steps */
+.ip-steps { display:flex; flex-direction:column; gap:16px; }
+.ip-step  { display:flex; gap:16px; align-items:flex-start; }
+.ip-step-num { width:36px; height:36px; border-radius:50%; background:var(--blue); color:#fff; font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.ip-step-body h3 { font-size:15px; font-weight:700; color:var(--blue-dark); margin-bottom:6px; }
+.ip-step-body p  { font-size:14px; color:var(--gray-dk); line-height:1.7; }
+
+/* Cards */
+.ip-cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:20px; }
+.ip-card  { background:#fff; border-radius:var(--r-lg); border:1.5px solid rgba(26,100,183,.1); padding:24px; transition:var(--tr); }
+.ip-card:hover { transform:translateY(-4px); box-shadow:var(--sh-lg); }
+
+@media(max-width:900px) {
+  .ip-prog-layout { grid-template-columns:1fr; }
+  .ip-prog-sidebar { position:static; }
+}

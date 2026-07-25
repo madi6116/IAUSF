@@ -1,0 +1,33 @@
+.housing-notice {
+  background: var(--orange-pl); border: 1.5px solid rgba(243,145,74,.3);
+  border-radius: 12px; padding: 16px 20px; margin-bottom: 36px;
+}
+.housing-notice strong { font-size: 14px; color: var(--orange-dk); display: block; margin-bottom: 6px; }
+.housing-notice p { font-size: 13px; color: var(--gray-dk); margin: 0; line-height: 1.65; }
+
+.housing-types {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px; margin-bottom: 48px;
+}
+.housing-type-card {
+  background: #fff; border-radius: var(--r-lg);
+  border: 1.5px solid rgba(26,100,183,.1);
+  padding: 24px; display: flex; flex-direction: column; gap: 10px;
+}
+.housing-type-card h3 { font-size: 16px; font-weight: 800; color: var(--blue-dark); }
+.housing-type-card p  { font-size: 13px; color: var(--gray-mid); line-height: 1.65; flex: 1; }
+.housing-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.housing-link {
+  font-size: 12px; font-weight: 700; color: var(--blue);
+  background: var(--blue-pale); padding: 4px 12px; border-radius: 50px;
+  transition: var(--tr); text-decoration: none;
+}
+.housing-link:hover { background: var(--blue); color: #fff; }
+
+.housing-tips { margin-bottom: 32px; }
+.housing-tips h2 { font-size: 22px; font-weight: 800; color: var(--blue-dark); margin-bottom: 16px; }
+.housing-tips ol { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
+.housing-tips li { font-size: 14px; color: var(--gray-dk); line-height: 1.7; }
+.housing-tips strong { color: var(--blue-dark); }
+
+@media(max-width:600px) { .housing-types { grid-template-columns: 1fr; } }
