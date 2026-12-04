@@ -50,7 +50,7 @@
 .k-welcome-text p { font-size: 18px; color: #000; line-height: 1.75; margin-bottom: 18px; }
 
 /* ── SATELLITE CAMPUS: 1/3 text + 2/3 slider overlapping ±120px ── */
-.k-satellite { padding: 0 0 120px; background: #fff; }
+.k-satellite { padding: 0 0 160px; background: #fff; }
 .k-satellite-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
 .k-satellite-text { padding: 80px 40px 0 0; }
 .k-satellite-text h5 { font-size: 22px; font-weight: 700; color: #000; margin: -12px 0 20px; }
@@ -79,10 +79,10 @@
 .k-slider-dots button.active { background: #fff; }
 
 /* ── STATS ── */
-.k-stats { padding: 0 0 80px; background: #fff; }
-.k-stats .stats-row { border-top: 1px solid #e8e8e8; }
-.k-stats .stats-row--secondary .stat-num { font-size: 36px; }
-.k-stats .stat-item + .stat-item { border-left: 1px solid #e8e8e8; }
+.k-facility-stats { margin-bottom: 40px; }
+.k-facility-stats .stats-row { border-top: 1px solid #e8e8e8; }
+.k-facility-stats .stats-row--secondary .stat-num { font-size: 36px; }
+.k-facility-stats .stat-item + .stat-item { border-left: 1px solid #e8e8e8; }
 .stats-live-note { font-size: 13px; color: #4c4c4c; margin-top: 14px; }
 .stats-live-note a { color: #0068b3; font-weight: 600; }
 .stats-live-note a:hover { color: #8dbce7; }
@@ -182,12 +182,18 @@
 }
 .k-campus-list a:hover { color: #8dbce7; }
 
+/* Community-slot tabs hold full content panels; extra bottom room for the photo pulled up from Get More Info */
+.k-section.k-community { padding-bottom: 260px; }
+.k-community .k-tab-panel { padding: 50px 50px 45px; }
+.k-community .k-lead { margin: 0 0 36px; }
+.k-community .k-service-grid { gap: 32px; }
+
 /* ── Responsive ── */
 @media (max-width: 1100px) {
   .k-service-grid, .k-attractions { grid-template-columns: repeat(2, 1fr); }
   .k-gallery { grid-template-columns: repeat(3, 1fr); }
   .k-tab { padding: 20px 25px 16px; }
-  .k-tab-panel { padding: 25px; }
+  .k-tab-panel, .k-community .k-tab-panel { padding: 25px; }
 }
 @media (max-width: 999px) {
   .k-title h2, .k-hero h1 { font-size: 40px; }
@@ -200,6 +206,7 @@
   .k-satellite-media { margin: 0; }
   .k-programs-head .k-btn-row { justify-content: flex-start; padding-top: 0; }
   .k-moreinfo-img { margin-top: 0; min-height: 300px; }
+  .k-section.k-community { padding-bottom: 80px; }
   .k-campus-list { grid-template-columns: 1fr; }
   .safety-list { grid-template-columns: 1fr; }
 }
@@ -216,5 +223,5 @@
   .k-sub-title { font-size: 24px; }
   .k-attraction h3 { font-size: 24px; }
   .k-campus-list a { font-size: 19px; }
-  .k-stats .stat-item + .stat-item { border-left: 0; }
+  .k-facility-stats .stat-item + .stat-item { border-left: 0; }
 }

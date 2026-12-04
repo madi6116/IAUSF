@@ -134,6 +134,8 @@ function Toggle({ title, children, defaultOpen = true }) {
   )
 }
 
+const sfTabs = ['Study in the Financial Capital of the West', 'Finance & Business Careers in SF']
+
 const campusInfoTabs = ['Contacts & Hours', 'Getting Here', 'Campus Safety']
 const campusTabContent = {
   'Contacts & Hours': (
@@ -246,29 +248,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── STATS ── */}
-      <section className="k-stats">
-        <div className="inner">
-          <div className="stats-row">
-            <StatCounter value={4359} suffix="" label="Students" />
-            <StatCounter value={1301} suffix="" label="F1 Int'l Students" />
-            <StatCounter value={1823} suffix="" label="Veteran Students" />
-            <StatCounter value={78}   suffix="" label="Countries Represented" />
-            <StatCounter value={8}    suffix="" label="Campus Locations" />
-            <StatCounter value={16}   suffix="" label="Programs Offered" />
-          </div>
-          <div className="stats-row stats-row--secondary">
-            <StatCounter value={10} suffix="" label="IAU Campuses (iaula.edu)" />
-            <StatCounter value={4}  suffix="" label="Countries with IAU Campuses" />
-            <StatCounter value={17} suffix="" label="IAU-Wide Programs" />
-          </div>
-          <p className="stats-live-note">
-            Second row reflects IAU's current university-wide network per iaula.edu.{' '}
-            <a href="https://iaula.edu/" target="_blank" rel="noreferrer">See live IAU-wide numbers on iaula.edu →</a>
-          </p>
-        </div>
-      </section>
-
       {/* ── PROGRAMS OFFERED + TUITION (#0068b3) ── */}
       <section className="k-programs">
         <div className="inner">
@@ -325,12 +304,32 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── FACILITIES / CAMPUS PHOTOS ── */}
+      {/* ── FACILITIES slot: campus intro, stats, photo gallery ── */}
       <section className="k-facilities">
         <div className="inner">
           <Title caption="Take a Look" title="Our Campus in the Financial District">
             <p className="k-lead">Real photos of IAU San Francisco at One Embarcadero Center</p>
           </Title>
+          {/* Stats sit where Bordeaux lists its facilities */}
+          <div className="k-facility-stats">
+            <div className="stats-row">
+              <StatCounter value={4359} suffix="" label="Students" />
+              <StatCounter value={1301} suffix="" label="F1 Int'l Students" />
+              <StatCounter value={1823} suffix="" label="Veteran Students" />
+              <StatCounter value={78}   suffix="" label="Countries Represented" />
+              <StatCounter value={8}    suffix="" label="Campus Locations" />
+              <StatCounter value={16}   suffix="" label="Programs Offered" />
+            </div>
+            <div className="stats-row stats-row--secondary">
+              <StatCounter value={10} suffix="" label="IAU Campuses (iaula.edu)" />
+              <StatCounter value={4}  suffix="" label="Countries with IAU Campuses" />
+              <StatCounter value={17} suffix="" label="IAU-Wide Programs" />
+            </div>
+            <p className="stats-live-note">
+              Second row reflects IAU's current university-wide network per iaula.edu.{' '}
+              <a href="https://iaula.edu/" target="_blank" rel="noreferrer">See live IAU-wide numbers on iaula.edu →</a>
+            </p>
+          </div>
           <div className="k-gallery">
             {campusPhotos.map((src, i) => (
               <a key={i} href={src} target="_blank" rel="noreferrer" className="k-gallery-item">
@@ -346,58 +345,6 @@ export default function Home() {
         <div className="inner">
           <Title caption="Campus Info" title="IAU San Francisco Campus" />
           <Tabs tabs={campusInfoTabs} content={campusTabContent} />
-        </div>
-      </section>
-
-      {/* ── WHY SAN FRANCISCO ── */}
-      <section className="k-section">
-        <div className="inner">
-          <Title caption="Why San Francisco?" title="Study in the Financial Capital of the West">
-            <p className="k-lead">San Francisco's Financial District is home to the largest concentration of financial institutions on the West Coast — putting IAU students at the center of global commerce.</p>
-          </Title>
-          <div className="k-service-grid">
-            {[
-              { stat:'$1.8T',  label:'Assets Under Management',     desc:'The Bay Area manages over $1.8 trillion in assets, making it one of the most powerful financial centers in the world.' },
-              { stat:'#3',     label:'Top US Financial Hub',        desc:'SF ranks among the top 3 US financial centers, home to Wells Fargo, Charles Schwab, Visa, and hundreds of investment firms.' },
-              { stat:'500+',   label:'Fintech Companies',           desc:'SF leads global fintech with companies like Stripe, Robinhood, Chime, and Brex redefining how money moves worldwide.' },
-              { stat:'36mo',   label:'STEM OPT Authorization',      desc:"MBA-BAn and MBA-MIS graduates qualify for 36 months of STEM OPT — extended access to SF's booming finance job market." },
-            ].map((c, i) => (
-              <div key={i} className="k-service">
-                <div className="k-service-stat finance-stat notranslate" translate="no">{c.stat}</div>
-                <h4>{c.label}</h4>
-                <p>{c.desc}</p>
-              </div>
-            ))}
-          </div>
-          <div className="k-badges">
-            {['Wells Fargo','Visa','Salesforce','Stripe','Charles Schwab','DocuSign','Lyft','Airbnb','Coinbase','Chime','Robinhood','Square'].map(c => (
-              <span key={c} className="notranslate" translate="no">{c}</span>
-            ))}
-          </div>
-          <p className="k-small">Major companies headquartered in San Francisco</p>
-        </div>
-      </section>
-
-      {/* ── CAREER OPPORTUNITIES (#f3f3f3) ── */}
-      <section className="k-section k-section--gray">
-        <div className="inner">
-          <Title caption="Career Opportunities" title={<>Finance &amp; Business Careers in SF</>}>
-            <p className="k-lead">Studying at IAU San Francisco puts you steps away from the West Coast's most powerful financial institutions</p>
-          </Title>
-          <div className="k-service-grid">
-            {[
-              { n:'01', title:'Global Banking & Investment',      text:"San Francisco's Financial District is home to major banks, investment firms, and wealth management companies. IAU students network with and intern at leading financial institutions through CPT." },
-              { n:'02', title:'Fintech & Financial Innovation',   text:"SF leads global fintech innovation. Companies like Stripe, Chime, and Coinbase are headquartered here, offering IAU students unparalleled exposure to the future of finance." },
-              { n:'03', title:'Venture Capital & Private Equity', text:"The Bay Area hosts more venture capital investment than anywhere else in the US. IAU students gain exposure to VC networks, angel investors, and private equity firms." },
-              { n:'04', title:'International Finance & Trade',    text:"SF's proximity to Asia-Pacific markets makes it a global trade hub. IAU's international student community aligns perfectly with careers in international finance." },
-            ].map(c => (
-              <div key={c.n} className="k-service">
-                <div className="k-service-stat career-num notranslate" translate="no">{c.n}</div>
-                <h4>{c.title}</h4>
-                <p>{c.text}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -423,6 +370,59 @@ export default function Home() {
           <div className="k-center">
             <a href="https://www.sftravel.com/" target="_blank" rel="noreferrer" className="btn btn-primary">SF Travel Guide</a>
           </div>
+        </div>
+      </section>
+
+      {/* ── COMMUNITY slot: Why San Francisco + Career Opportunities as tabs ── */}
+      <section className="k-section k-community">
+        <div className="inner">
+          <Title title="Why San Francisco?" />
+          <Tabs tabs={sfTabs} content={{
+            [sfTabs[0]]: (
+              <div className="tab-body">
+                <p className="k-lead">San Francisco's Financial District is home to the largest concentration of financial institutions on the West Coast — putting IAU students at the center of global commerce.</p>
+                <div className="k-service-grid">
+                  {[
+                    { stat:'$1.8T',  label:'Assets Under Management',     desc:'The Bay Area manages over $1.8 trillion in assets, making it one of the most powerful financial centers in the world.' },
+                    { stat:'#3',     label:'Top US Financial Hub',        desc:'SF ranks among the top 3 US financial centers, home to Wells Fargo, Charles Schwab, Visa, and hundreds of investment firms.' },
+                    { stat:'500+',   label:'Fintech Companies',           desc:'SF leads global fintech with companies like Stripe, Robinhood, Chime, and Brex redefining how money moves worldwide.' },
+                    { stat:'36mo',   label:'STEM OPT Authorization',      desc:"MBA-BAn and MBA-MIS graduates qualify for 36 months of STEM OPT — extended access to SF's booming finance job market." },
+                  ].map((c, i) => (
+                    <div key={i} className="k-service">
+                      <div className="k-service-stat finance-stat notranslate" translate="no">{c.stat}</div>
+                      <h4>{c.label}</h4>
+                      <p>{c.desc}</p>
+                    </div>
+                  ))}
+                </div>
+                <div className="k-badges">
+                  {['Wells Fargo','Visa','Salesforce','Stripe','Charles Schwab','DocuSign','Lyft','Airbnb','Coinbase','Chime','Robinhood','Square'].map(c => (
+                    <span key={c} className="notranslate" translate="no">{c}</span>
+                  ))}
+                </div>
+                <p className="k-small">Major companies headquartered in San Francisco</p>
+              </div>
+            ),
+            [sfTabs[1]]: (
+              <div className="tab-body">
+                <p className="k-lead">Studying at IAU San Francisco puts you steps away from the West Coast's most powerful financial institutions</p>
+                <div className="k-service-grid">
+                  {[
+                    { n:'01', title:'Global Banking & Investment',      text:"San Francisco's Financial District is home to major banks, investment firms, and wealth management companies. IAU students network with and intern at leading financial institutions through CPT." },
+                    { n:'02', title:'Fintech & Financial Innovation',   text:"SF leads global fintech innovation. Companies like Stripe, Chime, and Coinbase are headquartered here, offering IAU students unparalleled exposure to the future of finance." },
+                    { n:'03', title:'Venture Capital & Private Equity', text:"The Bay Area hosts more venture capital investment than anywhere else in the US. IAU students gain exposure to VC networks, angel investors, and private equity firms." },
+                    { n:'04', title:'International Finance & Trade',    text:"SF's proximity to Asia-Pacific markets makes it a global trade hub. IAU's international student community aligns perfectly with careers in international finance." },
+                  ].map(c => (
+                    <div key={c.n} className="k-service">
+                      <div className="k-service-stat career-num notranslate" translate="no">{c.n}</div>
+                      <h4>{c.title}</h4>
+                      <p>{c.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ),
+          }} />
         </div>
       </section>
 
