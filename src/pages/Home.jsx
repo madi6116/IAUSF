@@ -184,7 +184,6 @@ export default function Home() {
         <div className="k-hero-gradient" />
         <div className="inner k-hero-inner">
           <div className="k-hero-left">
-            <span className="k-caption light">Satellite Campus</span>
             <h1>San Francisco, CA<br/>(IAUSF)</h1>
             <div className="k-divider" />
           </div>
@@ -229,7 +228,7 @@ export default function Home() {
       <section className="k-satellite">
         <div className="inner k-satellite-grid">
           <div className="k-satellite-text">
-            <Title caption="Satellite Campus" title="San Francisco" />
+            <Title title="San Francisco" />
             <h5>California</h5>
             <ul className="k-check-list">
               {['Financial District Campus','F-1 Students Welcome','STEM OPT Eligible','Day 1 CPT Available','Affordable Tuition'].map(t => (
