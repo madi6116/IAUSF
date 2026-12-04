@@ -195,14 +195,20 @@ export default function Home() {
 
       {/* ── WELCOME (#f3f3f3): IAU affiliation column + welcome text ── */}
       <section className="k-welcome">
+        {/* 2×2 grid: headings share row 1, paragraphs share row 2, so both columns' text starts on the same line */}
         <div className="inner k-welcome-grid">
-          <div className="k-affiliation">
+          <div className="k-affiliation-head">
             <img
               src="https://iaula.edu/wp-content/uploads/2025/07/Logo_Round-Abstract-Blue.png"
               alt="International American University crest"
               className="k-affiliation-crest"
             />
             <span className="k-caption">Part of International American University</span>
+          </div>
+          <div className="k-welcome-head">
+            <Title title={<>Welcome to IAU San Francisco</>} />
+          </div>
+          <div className="k-affiliation">
             <p>
               IAU San Francisco (IAUSF) is a satellite campus of <strong>International American University</strong>, a
               private university headquartered in Los Angeles, California. IAUSF operates under IAU's institutional
@@ -213,7 +219,6 @@ export default function Home() {
             <a href="https://iaula.edu" target="_blank" rel="noreferrer" className="btn btn-text">Visit IAU Main Site <i className="fa-solid fa-arrow-right" /></a>
           </div>
           <div className="k-welcome-text">
-            <Title title={<>Welcome to IAU San Francisco</>} />
             <p>Study in the heart of the Financial District — where global banks, fintech innovators, and investment firms are steps from campus. IAU San Francisco gives you an unmatched environment to build your business career.</p>
             <p>Whether you are pursuing your MBA, DBA, or an undergraduate degree, IAUSF connects you to the West Coast's most powerful financial and business network.</p>
             <div className="k-btn-row">
