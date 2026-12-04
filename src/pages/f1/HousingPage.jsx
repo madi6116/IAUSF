@@ -134,7 +134,7 @@ export default function HousingPageSF() {
 
           <div style={{background:'var(--blue-pale)',borderRadius:2,padding:'20px 24px',marginTop:32}}>
             <p style={{fontSize:14,color:'var(--blue-dark)',margin:0}}>
-              <strong>Need assistance?</strong> Contact IAUSF admissions at <a href="mailto:info@sf.iaula.edu" style={{color:'var(--blue)',fontWeight:700}}>info@sf.iaula.edu</a> or call <a href="tel:+14150000000" style={{color:'var(--blue)',fontWeight:700}}>(415) 000-0000</a>. You can also visit the <a href="https://www.eli.edu/eli-san-francisco-housing" target="_blank" rel="noreferrer" style={{color:'var(--blue)',fontWeight:700}}>ELI housing page</a> for additional resources.
+              <strong>Need assistance?</strong> Contact IAUSF admissions at <a href="mailto:info@sf.iaula.edu" style={{color:'var(--blue)',fontWeight:700}}>info@sf.iaula.edu</a> or call <a href="tel:+15109362880" style={{color:'var(--blue)',fontWeight:700}}>+1 (510) 936-2880</a>. You can also visit the <a href="https://www.eli.edu/eli-san-francisco-housing" target="_blank" rel="noreferrer" style={{color:'var(--blue)',fontWeight:700}}>ELI housing page</a> for additional resources.
             </p>
           </div>
 

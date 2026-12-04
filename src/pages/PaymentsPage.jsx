@@ -27,7 +27,7 @@ export default function PaymentsPage() {
 
             <div style={{ background:'var(--blue-pale)', border:'1.5px solid rgba(26,100,183,.15)', borderRadius:2, padding:'16px 20px' }}>
               <p style={{ fontSize:13, color:'var(--blue-dark)', margin:0 }}>
-                Questions about payments? Contact us at <a href="mailto:info@sf.iaula.edu" style={{ fontWeight:700, color:'var(--blue)' }}>info@sf.iaula.edu</a> or call <a href="tel:+14150000000" style={{ fontWeight:700, color:'var(--blue)' }}>(415) 000-0000</a>.
+                Questions about payments? Contact us at <a href="mailto:info@sf.iaula.edu" style={{ fontWeight:700, color:'var(--blue)' }}>info@sf.iaula.edu</a> or call <a href="tel:+15109362880" style={{ fontWeight:700, color:'var(--blue)' }}>+1 (510) 936-2880</a>.
               </p>
             </div>
           </div>

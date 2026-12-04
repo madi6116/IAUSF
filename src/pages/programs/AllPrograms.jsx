@@ -95,8 +95,8 @@ function Sidebar({ related }) {
         <h3>Contact Admissions</h3>
         <p>Questions about this program?</p>
         <div style={{marginTop:12,display:'flex',flexDirection:'column',gap:8}}>
-          <a href="tel:+14150000000" style={{fontSize:14,fontWeight:600,color:'var(--blue-dark)'}}>
-            (415) 000-0000
+          <a href="tel:+15109362880" style={{fontSize:14,fontWeight:600,color:'var(--blue-dark)'}}>
+            +1 (510) 936-2880
           </a>
           <Link to="/admissions/apply" className="btn btn-primary btn-sm" style={{textAlign:'center'}}>Admissions Info</Link>
         </div>

@@ -18,7 +18,7 @@ export default function ContactPage() {
               <h2>IAU San Francisco (IAUSF)</h2>
               <div className="contact-details">
                 <div className="cdet"><span className="cdet-label">Address</span><div><strong>Address</strong><p>1 Embarcadero Center<br/>San Francisco, CA 94111, USA</p></div></div>
-                <div className="cdet"><span className="cdet-label">Phone</span><div><strong>Phone</strong><p><a href="tel:+14150000000">(415) 000-0000</a></p></div></div>
+                <div className="cdet"><span className="cdet-label">Phone</span><div><strong>Phone</strong><p><a href="tel:+15109362880">+1 (510) 936-2880</a></p></div></div>
                 <div className="cdet"><span className="cdet-label">Hours</span><div><strong>Office Hours</strong><p>Monday – Friday<br/>8:30 AM – 8:00 PM PST<br/><em>*Except Observed Holidays</em></p></div></div>
                 <div className="cdet"><span className="cdet-label">Email</span><div><strong>General</strong><p><a href="mailto:info@sf.iaula.edu">info@sf.iaula.edu</a></p></div></div>
               </div>
