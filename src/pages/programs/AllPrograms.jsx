@@ -35,10 +35,10 @@ function EngProfTable({ level }) {
   const labels = ['TOEFL iBT','TOEFL PBT','TOEIC','GRE','IELTS','iTEP','PTE','Duolingo','Lang Cert','ESL']
   const data = rows[level]
   return (
-    <div style={{overflowX:'auto',marginTop:16,marginBottom:8,borderRadius:12,border:'1px solid rgba(26,100,183,.1)'}}>
+    <div style={{overflowX:'auto',marginTop:16,marginBottom:8,borderRadius:2,border:'1px solid rgba(26,100,183,.1)'}}>
       <table style={{width:'100%',borderCollapse:'collapse',fontSize:12,whiteSpace:'nowrap'}}>
         <thead>
-          <tr style={{background:'var(--blue-dark)',color:'#fff'}}>
+          <tr style={{background:'var(--k-blue)',color:'#fff'}}>
             {labels.map(h => <th key={h} style={{padding:'8px 12px',fontWeight:700,fontSize:10,textTransform:'uppercase',letterSpacing:'.05em'}}>{h}</th>)}
           </tr>
         </thead>
@@ -55,7 +55,7 @@ function EngProfTable({ level }) {
 // ── ESL/Pathway Notice ────────────────────────────────────────────────────────
 function ESLNotice() {
   return (
-    <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.15)',borderRadius:12,padding:'14px 18px',marginTop:16,marginBottom:8}}>
+    <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.15)',borderRadius:2,padding:'14px 18px',marginTop:16,marginBottom:8}}>
       <strong style={{fontSize:13,color:'var(--blue-dark)',display:'block',marginBottom:6}}>
         ESL / Pathway Option — Available after July 2025
       </strong>
@@ -436,7 +436,7 @@ export function ESL() {
       <ISection>
         <ProgLayout sidebar={<Sidebar related={nonDegreeLinks}/>}>
           <div className="ip-prose">
-            <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.2)',borderRadius:12,padding:'14px 20px',marginBottom:24}}>
+            <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.2)',borderRadius:2,padding:'14px 20px',marginBottom:24}}>
               <strong style={{color:'var(--blue-dark)'}}>Availability — After July 2025</strong>
               <p style={{fontSize:13,marginTop:4,marginBottom:0}}>IAU San Francisco will be able to accept ESL/Pathway students after July 2025 in partnership with <a href="https://www.eli.edu" target="_blank" rel="noreferrer" style={{color:'var(--blue)',fontWeight:700}}>ELI English Language Institute</a> at One Embarcadero Center. ELI is SEVIS-approved and authorized to issue I-20s for international students. IAU San Jose is not currently able to accept ESL/Pathway students as the San Jose Learning Center is not yet SEVIS-approved.</p>
             </div>
@@ -489,7 +489,7 @@ export function Pathway() {
       <ISection>
         <ProgLayout sidebar={<Sidebar related={nonDegreeLinks}/>}>
           <div className="ip-prose">
-            <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.2)',borderRadius:12,padding:'14px 20px',marginBottom:24}}>
+            <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.2)',borderRadius:2,padding:'14px 20px',marginBottom:24}}>
               <strong style={{color:'var(--blue-dark)'}}>Availability — After July 2025</strong>
               <p style={{fontSize:13,marginTop:4,marginBottom:0}}>IAU San Francisco will be able to accept ESL/Pathway students after July 2025 in partnership with <a href="https://www.eli.edu" target="_blank" rel="noreferrer" style={{color:'var(--blue)',fontWeight:700}}>ELI English Language Institute</a> at One Embarcadero Center. ELI is SEVIS-approved and authorized to issue I-20s for international students. IAU San Jose is not currently able to accept ESL/Pathway students as the San Jose Learning Center is not yet SEVIS-approved.</p>
             </div>

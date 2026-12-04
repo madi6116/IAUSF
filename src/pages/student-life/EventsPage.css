@@ -21,17 +21,17 @@
 .event-date {
   font-size: 11px; font-weight: 700; text-transform: uppercase;
   letter-spacing: .08em; background: var(--orange-pl);
-  color: var(--orange-dk); padding: 3px 10px; border-radius: 50px;
+  color: var(--orange-dk); padding: 3px 10px; border-radius:2px;
 }
 .event-loc {
   font-size: 11px; font-weight: 600; color: var(--gray-mid);
-  background: var(--bg-light); padding: 3px 10px; border-radius: 50px;
+  background: var(--bg-light); padding: 3px 10px; border-radius:2px;
 }
 .event-card h3 { font-size: 15px; font-weight: 800; color: var(--blue-dark); }
 .event-card p  { font-size: 13px; color: var(--gray-mid); line-height: 1.65; flex: 1; }
 
 .events-cta-box {
-  background: linear-gradient(135deg, var(--blue-dark), var(--blue-mid));
+  background: var(--k-navy-2);
   border-radius: var(--r-lg); padding: 48px 40px;
   text-align: center; color: #fff; margin-top: 24px;
 }

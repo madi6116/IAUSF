@@ -162,7 +162,7 @@ function InteractiveCalendar() {
   function jumpTo(y, m) { setYear(y); setMonth(m) }
 
   return (
-    <div style={{ background: '#fff', border: '1.5px solid rgba(26,100,183,.1)', borderRadius: 16, padding: '28px 32px', boxShadow: 'var(--sh)', marginBottom: 24 }}>
+    <div style={{ background: '#fff', border: '1.5px solid rgba(26,100,183,.1)', borderRadius: 2, padding: '28px 32px', boxShadow: 'var(--sh)', marginBottom: 24 }}>
 
       {/* legend */}
       <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', marginBottom: 20 }}>
@@ -188,7 +188,7 @@ function InteractiveCalendar() {
             key={label}
             onClick={() => jumpTo(y, m)}
             style={{
-              fontSize: 12, fontWeight: 700, padding: '6px 12px', borderRadius: 999,
+              fontSize: 12, fontWeight: 700, padding: '6px 12px', borderRadius: 2,
               border: `1.5px solid ${year === y && month === m ? color : 'rgba(26,100,183,.15)'}`,
               background: year === y && month === m ? color : 'var(--bg-light)',
               color: year === y && month === m ? '#fff' : 'var(--gray-dk)',
@@ -224,7 +224,7 @@ function InteractiveCalendar() {
               key={i}
               style={{
                 border: '1.5px solid ' + (events ? 'color-mix(in srgb, ' + events[0].c + ' 25%, white)' : 'rgba(26,100,183,.06)'),
-                background: bg, borderRadius: 10, padding: '6px 6px 8px', minHeight: 92,
+                background: bg, borderRadius: 2, padding: '6px 6px 8px', minHeight: 92,
                 display: 'flex', flexDirection: 'column', gap: 3,
               }}
             >
@@ -241,7 +241,7 @@ function InteractiveCalendar() {
                       style={{
                         fontSize: 9.5, fontWeight: 700, lineHeight: 1.25, color: e.c,
                         background: 'color-mix(in srgb, ' + e.c + ' 12%, white)',
-                        borderRadius: 5, padding: '2px 4px',
+                        borderRadius: 2, padding: '2px 4px',
                         display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical',
                         overflow: 'hidden',
                       }}
@@ -265,7 +265,7 @@ export default function CalendarPage() {
       <section className="section section--white">
         <div className="inner" style={{ maxWidth:800 }}>
 
-          <div style={{ background:'var(--blue-pale)', border:'1.5px solid rgba(26,100,183,.15)', borderRadius:12, padding:'12px 20px', marginBottom:32, display:'flex', alignItems:'center', justifyContent:'space-between', flexWrap:'wrap', gap:8 }}>
+          <div style={{ background:'var(--blue-pale)', border:'1.5px solid rgba(26,100,183,.15)', borderRadius:2, padding:'12px 20px', marginBottom:32, display:'flex', alignItems:'center', justifyContent:'space-between', flexWrap:'wrap', gap:8 }}>
             <p style={{ fontSize:13, color:'var(--blue-dark)', margin:0 }}>For the complete IAU academic calendar, visit the full page on iaula.edu.</p>
             <a href="https://iaula.edu/calendar/" target="_blank" rel="noreferrer" style={{ fontSize:13, fontWeight:700, color:'var(--blue)', whiteSpace:'nowrap' }}>Full Calendar on iaula.edu →</a>
           </div>
@@ -282,7 +282,7 @@ export default function CalendarPage() {
               <div
                 key={b.label}
                 style={{
-                  padding:'12px 24px', borderRadius:10, display:'flex', justifyContent:'space-between',
+                  padding:'12px 24px', borderRadius:2, display:'flex', justifyContent:'space-between',
                   alignItems:'center', flexWrap:'wrap', gap:8,
                   background: 'linear-gradient(90deg, color-mix(in srgb, ' + b.color + ' 12%, white), color-mix(in srgb, ' + b.color + ' 4%, white))',
                 }}

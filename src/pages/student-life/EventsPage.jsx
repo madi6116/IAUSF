@@ -62,7 +62,7 @@ export default function EventsPageSF() {
                 <div key={t.name} className="explore-card">
                   <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-start',gap:8,flexWrap:'wrap'}}>
                     <h3 style={{flex:1}}>{t.name}</h3>
-                    <span style={{fontSize:11,fontWeight:700,color:'var(--blue)',background:'var(--blue-pale)',padding:'2px 10px',borderRadius:50,whiteSpace:'nowrap'}}>{t.loc}</span>
+                    <span style={{fontSize:11,fontWeight:700,color:'var(--blue)',background:'var(--blue-pale)',padding:'2px 10px',borderRadius:2,whiteSpace:'nowrap'}}>{t.loc}</span>
                   </div>
                   <p>{t.desc}</p>
                 </div>
@@ -70,7 +70,7 @@ export default function EventsPageSF() {
             </div>
           </div>
 
-          <div style={{background:'var(--blue-pale)',borderRadius:16,padding:'28px 32px',marginTop:24,textAlign:'center'}}>
+          <div style={{background:'var(--blue-pale)',borderRadius:2,padding:'28px 32px',marginTop:24,textAlign:'center'}}>
             <h2 style={{fontSize:20,fontWeight:800,color:'var(--blue-dark)',marginBottom:8}}>ELI Events & Activities</h2>
             <p style={{fontSize:14,color:'var(--gray-dk)',marginBottom:20,maxWidth:600,margin:'0 auto 20px'}}>IAU San Francisco partners with ELI (English Language Institute) at One Embarcadero Center. ELI hosts legendary parties, twice-monthly field trips, and excursions across San Francisco and the Bay Area for all students.</p>
             <a href="https://www.eli.edu/eli-san-francisco-events" target="_blank" rel="noreferrer" className="btn btn-primary">View ELI Events Calendar</a>

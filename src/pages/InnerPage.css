@@ -16,11 +16,11 @@
 .ip-sidebar-card h3 { font-size:15px; font-weight:800; color:var(--blue-dark); margin-bottom:10px; }
 .ip-sidebar-card p  { font-size:13px; color:var(--gray-dk); line-height:1.6; }
 .ip-sidebar-links { display:flex; flex-direction:column; gap:4px; }
-.ip-sidebar-link { font-size:13px; color:var(--blue); padding:6px 10px; border-radius:8px; transition:var(--tr); display:block; }
+.ip-sidebar-link { font-size:13px; color:var(--blue); padding:6px 10px; border-radius:2px; transition:var(--tr); display:block; }
 .ip-sidebar-link:hover { background:var(--bg-light); }
 
 /* Meta bar */
-.ip-meta-bar { display:flex; align-items:center; gap:16px; flex-wrap:wrap; background:var(--bg-light); border-radius:12px; padding:12px 16px; margin-bottom:24px; }
+.ip-meta-bar { display:flex; align-items:center; gap:16px; flex-wrap:wrap; background:var(--bg-light); border-radius:2px; padding:12px 16px; margin-bottom:24px; }
 .ip-meta-item { display:flex; flex-direction:column; gap:2px; }
 .ip-meta-label { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--gray-mid); }
 .ip-meta-val   { font-size:13px; font-weight:600; color:var(--blue-dark); }
@@ -41,9 +41,9 @@
 .ip-prose .highlight { background:var(--bg-light); border-left:4px solid var(--blue); border-radius:0 8px 8px 0; padding:14px 18px; }
 
 /* Tables */
-.ip-table-wrap { overflow-x:auto; border-radius:12px; border:1px solid rgba(26,100,183,.1); margin-bottom:16px; box-shadow:var(--sh); }
+.ip-table-wrap { overflow-x:auto; border-radius:2px; border:1px solid rgba(26,100,183,.1); margin-bottom:16px; box-shadow:var(--sh); }
 .ip-table { width:100%; border-collapse:collapse; font-size:13px; white-space:nowrap; }
-.ip-table thead tr { background:var(--blue-dark); color:#fff; }
+.ip-table thead tr { background:var(--k-blue); color:#fff; }
 .ip-table th { padding:11px 14px; text-align:left; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; }
 .ip-table tbody tr:nth-child(even) { background:var(--bg-light); }
 .ip-table tbody tr:hover { background:var(--blue-pale); }

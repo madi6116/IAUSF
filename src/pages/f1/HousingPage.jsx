@@ -77,7 +77,7 @@ export default function HousingPageSF() {
       <section className="section section--white">
         <div className="inner" style={{maxWidth:960}}>
 
-          <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.2)',borderRadius:16,padding:'24px 28px',marginBottom:40}}>
+          <div style={{background:'var(--blue-pale)',border:'1.5px solid rgba(26,100,183,.2)',borderRadius:2,padding:'24px 28px',marginBottom:40}}>
             <div style={{display:'flex',alignItems:'flex-start',gap:16,flexWrap:'wrap'}}>
               <div style={{flex:1}}>
                 <strong style={{fontSize:16,color:'var(--blue-dark)',display:'block',marginBottom:8}}>Housing in Partnership with ELI English Language Institute</strong>
@@ -92,7 +92,7 @@ export default function HousingPageSF() {
               <div key={h.name} className="housing-type-card">
                 <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-start',gap:8,flexWrap:'wrap',marginBottom:8}}>
                   <h3 style={{margin:0}}>{h.name}</h3>
-                  <span style={{fontSize:10,fontWeight:700,textTransform:'uppercase',letterSpacing:'.08em',background:'var(--blue-pale)',color:'var(--blue)',padding:'3px 10px',borderRadius:50,whiteSpace:'nowrap'}}>{h.type}</span>
+                  <span style={{fontSize:10,fontWeight:700,textTransform:'uppercase',letterSpacing:'.08em',background:'var(--blue-pale)',color:'var(--blue)',padding:'3px 10px',borderRadius:2,whiteSpace:'nowrap'}}>{h.type}</span>
                 </div>
                 <div style={{fontSize:15,fontWeight:800,color:'var(--blue-dark)',marginBottom:4}}>{h.price}</div>
                 <div style={{fontSize:12,color:'var(--gray-mid)',marginBottom:12}}>{h.walk} from IAUSF</div>
@@ -132,7 +132,7 @@ export default function HousingPageSF() {
             </ol>
           </div>
 
-          <div style={{background:'var(--blue-pale)',borderRadius:12,padding:'20px 24px',marginTop:32}}>
+          <div style={{background:'var(--blue-pale)',borderRadius:2,padding:'20px 24px',marginTop:32}}>
             <p style={{fontSize:14,color:'var(--blue-dark)',margin:0}}>
               <strong>Need assistance?</strong> Contact IAUSF admissions at <a href="mailto:info@sf.iaula.edu" style={{color:'var(--blue)',fontWeight:700}}>info@sf.iaula.edu</a> or call <a href="tel:+14150000000" style={{color:'var(--blue)',fontWeight:700}}>(415) 000-0000</a>. You can also visit the <a href="https://www.eli.edu/eli-san-francisco-housing" target="_blank" rel="noreferrer" style={{color:'var(--blue)',fontWeight:700}}>ELI housing page</a> for additional resources.
             </p>

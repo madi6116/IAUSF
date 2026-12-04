@@ -5,7 +5,7 @@ export default function DownloadsPage() {
     <PageShell eyebrow="Downloads" title="Forms & Downloads" subtitle="Access forms, documents, and resources for IAU San Francisco Campus.">
       <section className="section section--white">
         <div className="inner" style={{ maxWidth:800 }}>
-          <div style={{ background:'var(--blue-pale)', border:'1.5px solid rgba(26,100,183,.15)', borderRadius:12, padding:'12px 20px', marginBottom:32, display:'flex', alignItems:'center', justifyContent:'space-between', flexWrap:'wrap', gap:8 }}>
+          <div style={{ background:'var(--blue-pale)', border:'1.5px solid rgba(26,100,183,.15)', borderRadius:2, padding:'12px 20px', marginBottom:32, display:'flex', alignItems:'center', justifyContent:'space-between', flexWrap:'wrap', gap:8 }}>
             <p style={{ fontSize:13, color:'var(--blue-dark)', margin:0 }}>For the complete IAU forms and downloads library, visit iaula.edu.</p>
             <a href="https://iaula.edu/downloads/" target="_blank" rel="noreferrer" style={{ fontSize:13, fontWeight:700, color:'var(--blue)', whiteSpace:'nowrap' }}>All Downloads on iaula.edu →</a>
           </div>
@@ -20,7 +20,7 @@ export default function DownloadsPage() {
               { name:'Transcript Request Form',             href:'https://iaula.edu/downloads/' },
             ].map(d => (
               <a key={d.name} href={d.href} target="_blank" rel="noreferrer"
-                style={{ display:'flex', alignItems:'center', justifyContent:'space-between', background:'#fff', border:'1.5px solid rgba(26,100,183,.1)', borderRadius:12, padding:'16px 20px', transition:'var(--tr)', textDecoration:'none' }}
+                style={{ display:'flex', alignItems:'center', justifyContent:'space-between', background:'#fff', border:'1.5px solid rgba(26,100,183,.1)', borderRadius:2, padding:'16px 20px', transition:'var(--tr)', textDecoration:'none' }}
                 onMouseEnter={e => e.currentTarget.style.borderColor = 'var(--blue)'}
                 onMouseLeave={e => e.currentTarget.style.borderColor = 'rgba(26,100,183,.1)'}
               >

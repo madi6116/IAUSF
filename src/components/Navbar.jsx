@@ -121,43 +121,48 @@ export default function Navbar() {
   useEffect(() => { setMobileOpen(false); setActiveMenu(null) }, [location])
 
   useEffect(() => {
-   const onScroll = () => {
-  setScrolled(window.scrollY > 36)
-}
+    const onScroll = () => setScrolled(window.scrollY > 44)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
   return (
     <>
+      {/* ── Top bar (Kingster: navy, right-aligned links + Apply button) ── */}
       <div className="topbar">
         <div className="topbar-inner">
-          <div className="topbar-left">
+          <div className="topbar-right">
             <Link to="/contact" className="topbar-link">Contact</Link>
             <a href="https://iaula.edu/downloads/" target="_blank" rel="noreferrer" className="topbar-link">Downloads</a>
             <Link to="/payments" className="topbar-link">Payments</Link>
             <Link to="/about/accreditations" className="topbar-link">Accreditations</Link>
             <a href="https://iaula.edu" target="_blank" rel="noreferrer" className="topbar-link">IAU Main</a>
             <div className="topbar-portal-wrap">
-              <span className="topbar-link">Portals ▾</span>
+              <span className="topbar-link">Portals <i className="fa fa-angle-down" aria-hidden="true" /></span>
               <div className="portal-dropdown">
                 <a href="https://iauonline.net" target="_blank" rel="noreferrer" className="portal-item">IAUonline</a>
                 <a href="https://iau.ampeducator.com/web/home/dashboard/prepare" target="_blank" rel="noreferrer" className="portal-item">myIAU</a>
                 <a href="https://proxy.lirn.net/IntlAmerUniv" target="_blank" rel="noreferrer" className="portal-item">LIRN</a>
               </div>
             </div>
+            <LanguageSwitcher />
+            <Link to="/admissions/apply" className="topbar-apply">Apply Now!</Link>
           </div>
         </div>
       </div>
 
+      {/* ── Header (Kingster plain header: logo left, menu right) ── */}
       <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
-        <div className="navbar-inner inner">
+        <div className="navbar-inner">
           <Link to="/" className="brand">
-  <img
-    src="https://iaula.edu/wp-content/uploads/2026/04/IAU-Logo-with-Text-Blue.png"
-    alt="International American University"
-    className="brand-logo-img"
-  />
-  <span className="brand-campus-suffix">San Francisco</span>
-</Link>
+            <img
+              src="https://iaula.edu/wp-content/uploads/2026/04/IAU-Logo-with-Text-Blue.png"
+              alt="International American University"
+              className="brand-logo-img"
+            />
+            <span className="brand-campus-suffix">San Francisco</span>
+          </Link>
 
           <div className="desktop-nav" onMouseLeave={() => setActiveMenu(null)}>
             {NAV.map(item => (
@@ -166,10 +171,7 @@ export default function Navbar() {
                 className={`nav-item${activeMenu === item.label ? ' active' : ''}`}
                 onMouseEnter={() => setActiveMenu(item.label)}
               >
-                <button className="nav-trigger">
-                  {item.label}
-                  <span className="nav-caret">&#8964;</span>
-                </button>
+                <button className="nav-trigger">{item.label}</button>
                 {activeMenu === item.label && (
                   <div className={`mega-menu cols-${item.groups.length}`}>
                     {item.groups.map(g => (
@@ -182,12 +184,11 @@ export default function Navbar() {
                 )}
               </div>
             ))}
+            <SearchBar />
           </div>
 
           <div className="navbar-right">
-            <SearchBar />
-            <LanguageSwitcher />
-            <Link to="/admissions/apply" className="nav-apply-btn">Apply Now!</Link>
+            <div className="mobile-only"><SearchBar /></div>
             <button className={`hamburger${mobileOpen ? ' open' : ''}`} onClick={() => setMobileOpen(o => !o)} aria-label="Toggle menu">
               <span /><span /><span />
             </button>
@@ -195,8 +196,10 @@ export default function Navbar() {
         </div>
       </nav>
 
+      {/* ── Mobile menu (Kingster mmenu: navy panel) ── */}
       <div className={`mobile-nav${mobileOpen ? ' open' : ''}`}>
         <div className="mobile-nav-inner">
+          <button className="mob-close" onClick={() => setMobileOpen(false)} aria-label="Close menu">×</button>
           {NAV.map(item => (
             <div key={item.label} className="mob-item">
               <button className="mob-trigger" onClick={() => setMobExpanded(mobExpanded === item.label ? null : item.label)}>
@@ -219,6 +222,11 @@ export default function Navbar() {
               )}
             </div>
           ))}
+          <div className="mob-utility">
+            <Link to="/contact" onClick={() => setMobileOpen(false)}>Contact</Link>
+            <a href="https://iaula.edu/downloads/" target="_blank" rel="noreferrer">Downloads</a>
+            <Link to="/payments" onClick={() => setMobileOpen(false)}>Payments</Link>
+          </div>
           <Link to="/admissions/apply" className="mob-apply" onClick={() => setMobileOpen(false)}>Apply Now!</Link>
         </div>
       </div>

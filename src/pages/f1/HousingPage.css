@@ -1,6 +1,6 @@
 .housing-notice {
   background: var(--orange-pl); border: 1.5px solid rgba(243,145,74,.3);
-  border-radius: 12px; padding: 16px 20px; margin-bottom: 36px;
+  border-radius:2px; padding: 16px 20px; margin-bottom: 36px;
 }
 .housing-notice strong { font-size: 14px; color: var(--orange-dk); display: block; margin-bottom: 6px; }
 .housing-notice p { font-size: 13px; color: var(--gray-dk); margin: 0; line-height: 1.65; }
@@ -19,7 +19,7 @@
 .housing-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
 .housing-link {
   font-size: 12px; font-weight: 700; color: var(--blue);
-  background: var(--blue-pale); padding: 4px 12px; border-radius: 50px;
+  background: var(--blue-pale); padding: 4px 12px; border-radius:2px;
   transition: var(--tr); text-decoration: none;
 }
 .housing-link:hover { background: var(--blue); color: #fff; }

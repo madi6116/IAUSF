@@ -15,10 +15,10 @@ export default function EnglishProficiencyPage() {
           </p>
 
           <h2 style={{fontSize:20,fontWeight:800,color:'var(--blue-dark)',marginBottom:20}}>Standardized English Exam / Scores Chart</h2>
-          <div style={{overflowX:'auto',borderRadius:16,border:'1px solid rgba(26,100,183,.1)',boxShadow:'var(--sh)',marginBottom:12}}>
+          <div style={{overflowX:'auto',borderRadius:2,border:'1px solid rgba(26,100,183,.1)',boxShadow:'var(--sh)',marginBottom:12}}>
             <table style={{width:'100%',borderCollapse:'collapse',fontSize:13,whiteSpace:'nowrap'}}>
               <thead>
-                <tr style={{background:'var(--blue-dark)',color:'#fff'}}>
+                <tr style={{background:'var(--k-blue)',color:'#fff'}}>
                   {['Program','TOEFL iBT','TOEFL (PBT)','TOEIC','GRE','IELTS','iTEP','PTE Academic','Duolingo','Language Cert','ESL Level'].map(h => (
                     <th key={h} style={{padding:'12px 14px',textAlign:'left',fontSize:11,textTransform:'uppercase',letterSpacing:'.05em'}}>{h}</th>
                   ))}
@@ -50,14 +50,14 @@ export default function EnglishProficiencyPage() {
               { title:'2. Credit Hours in English', desc:'Undergrad: at least 12 semester / 18 quarter hours / 180 contact hours. Graduate: at least 9 semester / 13.5 quarter hours / 135 contact hours. Must be from an accredited institution where English was the language of instruction, average grade "C" or higher. Units from English language training institutions do not count.' },
               { title:'3. Alternative Standardized Exams', desc:'SAT Evidence-Based Reading and Writing score of 570+ or ACT English score of 20+. Other exams (NCLEX, CPA, MCAT) reviewed case-by-case.' },
             ].map(item => (
-              <div key={item.title} style={{background:'var(--bg-light)',borderRadius:12,padding:'18px 22px',border:'1.5px solid rgba(26,100,183,.08)'}}>
+              <div key={item.title} style={{background:'var(--bg-light)',borderRadius:2,padding:'18px 22px',border:'1.5px solid rgba(26,100,183,.08)'}}>
                 <strong style={{fontSize:14,color:'var(--blue-dark)',display:'block',marginBottom:8}}>{item.title}</strong>
                 <p style={{fontSize:13,color:'var(--gray-dk)',lineHeight:1.75,margin:0}}>{item.desc}</p>
               </div>
             ))}
           </div>
 
-          <div style={{background:'var(--blue-pale)',borderRadius:12,padding:'20px 24px'}}>
+          <div style={{background:'var(--blue-pale)',borderRadius:2,padding:'20px 24px'}}>
             <p style={{fontSize:14,color:'var(--blue-dark)',margin:0}}>
               Questions? Contact admissions at <a href="mailto:info@sf.iaula.edu" style={{color:'var(--blue)',fontWeight:700}}>info@sf.iaula.edu</a>. <a href="https://iaula.edu/admreq/" target="_blank" rel="noreferrer" style={{color:'var(--blue)',fontWeight:700}}>View full requirements on iaula.edu →</a>
             </p>

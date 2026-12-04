@@ -16,7 +16,7 @@
 .lang-dropdown {
   position: absolute; top: calc(100% + 6px); right: 0;
   background: #fff; border: 1.5px solid rgba(26,100,183,.12);
-  border-radius: 12px; padding: 6px 0; min-width: 160px;
+  border-radius: 0; padding: 6px 0; min-width: 160px;
   box-shadow: 0 12px 40px rgba(17,32,68,.15); z-index: 9999;
   animation: fadeIn .15s ease;
 }

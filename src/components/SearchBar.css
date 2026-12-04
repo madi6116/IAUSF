@@ -78,3 +78,11 @@
   .search-overlay { padding-top: 60px; }
   .search-modal { margin: 0 12px; border-radius: 16px; }
 }
+
+/* Kingster search overlay: near-black backdrop, square corners */
+.search-overlay { background: rgba(0,0,0,.88); backdrop-filter: none; padding-top: 18vh; }
+.search-modal { border-radius: 2px; box-shadow: none; }
+.search-input-wrap { border-bottom-color: #e8e8e8; }
+.sr-title { color: #303030; }
+.sr-cat { border-radius: 2px; background: #e6f0f8; color: #0068b3; }
+@media(max-width: 600px) { .search-modal { border-radius: 2px; } }

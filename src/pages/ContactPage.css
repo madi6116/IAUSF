@@ -7,16 +7,16 @@
 .cdet strong { font-size:13px; font-weight:700; color:var(--blue-dark); display:block; margin-bottom:4px; }
 .cdet p { font-size:13px; color:var(--gray-dk); line-height:1.6; margin:0; }
 .cdet a { color:var(--blue); font-weight:600; }
-.map-btn { display:inline-flex; align-items:center; gap:8px; background:var(--blue); color:#fff !important; padding:10px 20px; border-radius:50px; font-size:13px; font-weight:700; margin-top:20px; transition:var(--tr); }
+.map-btn { display:inline-flex; align-items:center; gap:8px; background:var(--blue); color:#fff !important; padding:10px 20px; border-radius:2px; font-size:13px; font-weight:700; margin-top:20px; transition:var(--tr); }
 .map-btn:hover { background:var(--blue-mid); transform:translateY(-2px); }
 .contact-form { background:#fff; border-radius:var(--r-lg); border:1.5px solid rgba(26,100,183,.1); padding:32px; box-shadow:var(--sh); }
 .contact-form h2 { font-size:20px; font-weight:800; color:var(--blue-dark); margin-bottom:24px; }
 .form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 .form-group { display:flex; flex-direction:column; gap:6px; margin-bottom:16px; }
 .form-group label { font-size:13px; font-weight:600; color:var(--blue-dark); }
-.form-group input, .form-group select, .form-group textarea { padding:12px 16px; border:1.5px solid rgba(26,100,183,.2); border-radius:10px; font-family:var(--font); font-size:14px; outline:none; transition:border-color .2s; }
+.form-group input, .form-group select, .form-group textarea { padding:12px 16px; border:1.5px solid rgba(26,100,183,.2); border-radius:2px; font-family:var(--font); font-size:14px; outline:none; transition:border-color .2s; }
 .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color:var(--blue); }
-.btn-submit { width:100%; padding:14px; background:var(--blue); color:#fff; border:none; border-radius:50px; font-family:var(--font); font-size:15px; font-weight:700; cursor:pointer; transition:var(--tr); }
+.btn-submit { width:100%; padding:14px; background:var(--blue); color:#fff; border:none; border-radius:2px; font-family:var(--font); font-size:15px; font-weight:700; cursor:pointer; transition:var(--tr); }
 .btn-submit:hover { background:var(--blue-mid); transform:translateY(-2px); }
 .form-success { text-align:center; padding:48px 24px; }
 .form-success-check { display:inline-flex; width:64px; height:64px; border-radius:50%; background:var(--blue); color:#fff; font-size:28px; align-items:center; justify-content:center; margin-bottom:20px; }

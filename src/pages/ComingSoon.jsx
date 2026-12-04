@@ -6,7 +6,7 @@ export function ComingSoon({ title, eyebrow, iauUrl }) {
       <section className="section section--white">
         <div style={{ maxWidth: 600, margin: '0 auto', textAlign: 'center', padding: '48px 24px' }}>
           {iauUrl && (
-            <div style={{ background: 'var(--blue-pale)', border: '1.5px solid rgba(26,100,183,.15)', borderRadius: 12, padding: '12px 20px', marginBottom: 32, display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
+            <div style={{ background: 'var(--blue-pale)', border: '1.5px solid rgba(26,100,183,.15)', borderRadius: 2, padding: '12px 20px', marginBottom: 32, display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
               <p style={{ fontSize: 13, color: 'var(--blue-dark)', margin: 0 }}>For complete information, visit the full page on iaula.edu.</p>
               <a href={iauUrl} target="_blank" rel="noreferrer" style={{ fontSize: 13, fontWeight: 700, color: 'var(--blue)', whiteSpace: 'nowrap' }}>View on iaula.edu →</a>
             </div>
