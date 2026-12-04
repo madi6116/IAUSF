@@ -40,7 +40,7 @@
 .k-hero-right { padding-bottom: 6px; }
 
 /* ── WELCOME: #f3f3f3, 80 / 150 padding ── */
-.k-welcome { background: #f3f3f3; padding: 80px 0 150px; }
+.k-welcome { background: #f3f3f3; padding: 80px 0; }
 .k-welcome-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 70px; row-gap: 0; align-items: start; }
 .k-affiliation-head { display: flex; align-items: center; gap: 24px; align-self: center; padding-bottom: 28px; }
 .k-affiliation-head .k-caption { margin: 0; }
@@ -53,9 +53,9 @@
 .k-affiliation p { margin-bottom: 4px; }
 
 /* ── SATELLITE CAMPUS: 1/3 text + 2/3 slider overlapping ±120px ── */
-.k-satellite { padding: 0 0 160px; background: #fff; }
-.k-satellite-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
-.k-satellite-text { padding: 80px 40px 0 0; }
+.k-satellite { padding: 80px 0; background: #fff; }
+.k-satellite-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: end; }
+.k-satellite-text { padding: 0 40px 0 0; }
 .k-satellite-text h5 { font-size: 22px; font-weight: 700; color: #000; margin: -12px 0 20px; }
 .k-check-list { list-style: none; margin-bottom: 28px; }
 .k-check-list li { display: flex; gap: 12px; align-items: baseline; font-size: 16px; font-weight: 500; color: #000; padding: 5px 0; }
@@ -64,7 +64,7 @@
 .k-highlights li { padding: 14px 0; border-bottom: 1px solid #e8e8e8; display: flex; flex-direction: column; }
 .k-highlights span { font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: #0068b3; }
 .k-highlights b { font-size: 17px; color: #000; font-weight: 600; }
-.k-satellite-media { margin: -120px 0 -120px; position: relative; z-index: 2; }
+.k-satellite-media { position: relative; margin-bottom: 15px; } /* lift past the last fact's 14px bottom padding + 1px rule so the slider ends with the text */
 
 /* Flexslider-style gallery slider */
 .k-slider { position: relative; aspect-ratio: 9 / 5; background: #000; overflow: hidden; }
@@ -206,9 +206,9 @@
   .k-welcome { padding-bottom: 80px; }
   .k-affiliation-head { order: 1; } .k-affiliation { order: 2; margin-bottom: 50px; }
   .k-welcome-head { order: 3; } .k-welcome-text { order: 4; }
-  .k-satellite { padding-bottom: 60px; }
-  .k-satellite-text { padding: 60px 0 0; }
-  .k-satellite-media { margin: 0; }
+  .k-satellite { padding: 60px 0; }
+  .k-satellite-text { padding: 0; }
+  .k-satellite-media { margin-bottom: 0; }
   .k-programs-head .k-btn-row { justify-content: flex-start; padding-top: 0; }
   .k-moreinfo-img { margin-top: 0; min-height: 300px; }
   .k-section.k-community { padding-bottom: 80px; }
